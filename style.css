@@ -251,7 +251,41 @@ footer {
   from { opacity: .15; transform: scale(.7); }
   to { opacity: .9; transform: scale(1.3); }
 }
+.s7 {
+  top: 1150px;
+  left: 18%;
+  width: 65px;
+}
 
+.s8 {
+  top: 1400px;
+  right: 20%;
+  width: 70px;
+}
+
+.s9 {
+  top: 1700px;
+  left: 8%;
+  width: 75px;
+}
+
+.s10 {
+  top: 1950px;
+  right: 8%;
+  width: 65px;
+}
+
+.s11 {
+  top: 2200px;
+  left: 22%;
+  width: 80px;
+}
+
+.s12 {
+  top: 2450px;
+  right: 15%;
+  width: 75px;
+}
 
   .section-heading h2, .sticker-section h2 {
     font-size: 43px;
