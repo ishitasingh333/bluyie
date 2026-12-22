@@ -22,3 +22,23 @@ for (let i = 0; i < 25; i++) {
   sparkle.style.animationDelay = Math.random() * 4 + 's';
   sparkleContainer.appendChild(sparkle);
 }
+
+const music = document.getElementById("backgroundMusic");
+const musicButton = document.getElementById("musicToggle");
+const disc = document.querySelector(".music-disc");
+
+musicButton.addEventListener("click", async () => {
+  if (music.paused) {
+    try {
+      await music.play();
+      musicButton.textContent = "Ⅱ";
+      disc.style.animationPlayState = "running";
+    } catch (error) {
+      musicButton.textContent = "▶";
+    }
+  } else {
+    music.pause();
+    musicButton.textContent = "▶";
+    disc.style.animationPlayState = "paused";
+  }
+});
