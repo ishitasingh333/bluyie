@@ -1,59 +1,24 @@
 
-const enterBtn = document.getElementById('enterBtn');
-const welcome = document.getElementById('welcome');
-const main = document.getElementById('main');
-const music = document.getElementById('music');
-const playBtn = document.getElementById('playBtn');
-const progress = document.getElementById('progress');
-const time = document.getElementById('time');
-
-enterBtn.addEventListener('click', async () => {
-  welcome.classList.add('hidden');
-  main.classList.remove('hidden');
-
-  try {
-    await music.play();
-    playBtn.textContent = 'Ⅱ';
-  } catch {
-    playBtn.textContent = '▶';
-  }
-});
-
-playBtn.addEventListener('click', async () => {
-  if (music.paused) {
-    try {
-      await music.play();
-      playBtn.textContent = 'Ⅱ';
-    } catch {
-      playBtn.textContent = '▶';
+// Smooth scrolling for all internal links
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener('click', function(event) {
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      event.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth' });
     }
-  } else {
-    music.pause();
-    playBtn.textContent = '▶';
-  }
+  });
 });
 
-music.addEventListener('timeupdate', () => {
-  if (!music.duration || !Number.isFinite(music.duration)) return;
+// Gentle sparkle effect
+const sparkleContainer = document.querySelector('.sparkle-bg');
 
-  progress.value = (music.currentTime / music.duration) * 100;
-
-  const minutes = Math.floor(music.currentTime / 60);
-  const seconds = Math.floor(music.currentTime % 60);
-
-  time.textContent = `${minutes}:${String(seconds).padStart(2, '0')}`;
-});
-
-progress.addEventListener('input', () => {
-  if (music.duration && Number.isFinite(music.duration)) {
-    music.currentTime = (progress.value / 100) * music.duration;
-  }
-});
-
-music.addEventListener('ended', () => {
-  playBtn.textContent = '▶';
-});
-
-document.getElementById('letterBtn').addEventListener('click', () => {
-  document.getElementById('letter').classList.toggle('hidden');
-});
+for (let i = 0; i < 25; i++) {
+  const sparkle = document.createElement('span');
+  sparkle.textContent = '✦';
+  sparkle.className = 'sparkle';
+  sparkle.style.left = Math.random() * 100 + '%';
+  sparkle.style.top = Math.random() * 100 + '%';
+  sparkle.style.animationDelay = Math.random() * 4 + 's';
+  sparkleContainer.appendChild(sparkle);
+}
