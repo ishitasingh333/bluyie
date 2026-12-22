@@ -1,0 +1,224 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #edf6ff;
+  color: #496783;
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+.hidden { display: none !important; }
+
+.welcome {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: linear-gradient(145deg, #d6eaff, #f5faff);
+}
+
+.welcome-card {
+  text-align: center;
+  max-width: 430px;
+  padding: 45px 25px;
+  background: rgba(255,255,255,.72);
+  border: 1px solid white;
+  border-radius: 30px;
+  box-shadow: 0 15px 50px #a9cce833;
+}
+
+.welcome-cat {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  animation: float 3s ease-in-out infinite;
+}
+
+.sparkle {
+  font-size: 30px;
+  color: #8db7e6;
+}
+
+.small-text, .eyebrow {
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #85a8cc;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+}
+
+.welcome h1 {
+  font-size: 36px;
+  margin: 15px 0;
+  color: #50769b;
+}
+
+.subtitle {
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+button {
+  background: #8db9e5;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: .3s;
+}
+
+button:hover {
+  background: #6598ca;
+  transform: translateY(-2px);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 7%;
+  background: #f8fbff;
+}
+
+.logo { font-family: 'Playfair Display', serif; }
+.nav-note { font-size: 12px; }
+
+.hero {
+  text-align: center;
+  padding: 95px 20px 70px;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 8vw, 75px);
+  line-height: 1.2;
+  margin: 25px 0;
+}
+
+.hero h1 i { color: #82a9d3; }
+
+.hero-text { font-size: 14px; }
+
+.scrapbook, .album-section, .gallery,
+.letter-section {
+  max-width: 850px;
+  margin: 45px auto;
+  padding: 30px;
+  text-align: center;
+}
+
+.note-card {
+  background: white;
+  padding: 45px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px #aac9e622;
+  max-width: 480px;
+  margin: auto;
+  transform: rotate(-1deg);
+}
+
+.note-card h2 {
+  font-size: 28px;
+  margin: 20px 0;
+}
+
+.sticker img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+}
+
+.sticker-one { text-align: left; }
+.sticker-two { text-align: right; }
+
+.album-section h2, .gallery h2,
+.letter-section h2 {
+  margin: 18px 0 30px;
+  font-size: 32px;
+}
+
+.music-card {
+  background: white;
+  border-radius: 25px;
+  padding: 25px;
+  max-width: 350px;
+  margin: auto;
+  box-shadow: 0 12px 35px #aac9e622;
+}
+
+.album-cover {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.song-info { padding: 20px 0; }
+.song-info p { font-size: 12px; margin-top: 7px; }
+
+.player-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.player-controls input { flex: 1; min-width: 0; }
+
+#time { font-size: 11px; }
+
+.sticker-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.sticker-grid img {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  animation: float 4s ease-in-out infinite;
+}
+
+.letter {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  margin-top: 25px;
+  line-height: 2;
+  animation: appear .5s ease;
+}
+
+footer {
+  text-align: center;
+  padding: 45px 15px;
+  background: #e0efff;
+  font-family: 'Playfair Display', serif;
+}
+
+footer p { margin-top: 10px; }
+
+@keyframes float {
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media(max-width:600px) {
+  .hero { padding: 65px 15px; }
+  .scrapbook, .album-section,
+  .gallery, .letter-section { padding: 20px; }
+  .welcome h1 { font-size: 29px; }
+}
