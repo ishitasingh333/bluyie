@@ -1,105 +1,92 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>A Little Something For You ♡</title>
+  <title>for you bbg ♡</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <div class="welcome" id="welcome">
-    <div class="welcome-card">
-      <div class="sparkle">✧ ˚</div>
-      <img src="assets/stickers/cat-bouquet.png"
-           class="welcome-cat"
-           alt="Cat holding a bouquet">
-      <p class="small-text">a tiny little surprise for you</p>
-      <h1>Welcome bbg!! ♡</h1>
-      <p class="subtitle">I made a little corner of the internet just for you.</p>
-      <button id="enterBtn">Open your surprise ♡</button>
-    </div>
-  </div>
+  <div class="sparkle-bg"></div>
 
-  <main id="main" class="hidden">
+  <!-- Floating decorations: replace image paths with your stickers -->
+  <img class="sticker s1" src="assets/stickers/bow.png" alt="">
+  <img class="sticker s2" src="assets/stickers/star.png" alt="">
+  <img class="sticker s3" src="assets/stickers/cloud.png" alt="">
+  <img class="sticker s4" src="assets/stickers/heart.png" alt="">
+  <img class="sticker s5" src="assets/stickers/butterfly.png" alt="">
+  <img class="sticker s6" src="assets/stickers/flower.png" alt="">
 
-    <nav>
-      <span class="logo">little blue diary ♡</span>
-      <span class="nav-note">made with love ✧</span>
-    </nav>
+  <header class="top">
+    <span>୨୧ made with love ୨୧</span>
+    <span>♡ a little surprise ♡</span>
+  </header>
+
+  <main>
 
     <section class="hero">
-      <p class="eyebrow">A LITTLE PLACE FOR YOU</p>
-      <h1>Somewhere in<br><i>my little universe...</i></h1>
-      <p class="hero-text">a collection of little things, just because ♡</p>
+      <p class="tiny">✧･ﾟ: *✧･ﾟ:*</p>
+      <h1>for you bbg <span>♡</span></h1>
+      <p class="subtitle">this lill thing cuz u deserve it 🎀</p>
+      <div class="hero-decoration">꒰ঌ ♡ ໒꒱</div>
+      <a href="#little-things" class="cute-button">open it bbg ↓</a>
     </section>
 
-    <section class="scrapbook">
-      <div class="sticker sticker-one">
-        <img src="assets/stickers/flower.png" alt="">
+    <section class="little-section" id="little-things">
+      <div class="section-heading">
+        <span>˚₊‧꒰ა ☆ ໒꒱ ‧₊˚</span>
+        <h2>just a little something</h2>
+        <p>hope this makes you smile ♡</p>
       </div>
-      <div class="note-card">
-        <span>dear you,</span>
-        <h2>You're a little piece of sunshine in this blue world.</h2>
-        <p>Just a small reminder that someone appreciates you. ♡</p>
+
+      <div class="note-grid">
+        <div class="note note-one">
+          <span>🎀</span>
+          <p>thanks a lott</p>
+        </div>
+        <div class="note note-two">
+          <span>☁️</span>
+          <p>you deserve all the cute things huehue</p>
+        </div>
+        <div class="note note-three">
+          <span>🧸</span>
+          <p>a tiny corner of happiness</p>
+        </div>
+        <div class="note note-four">
+          <span>💌</span>
+          <p>just because ♡</p>
+        </div>
       </div>
-      <div class="sticker sticker-two">
+    </section>
+
+    <section class="sticker-section">
+      <h2>little things everywhere ✧</h2>
+      <p>a whole lot of cuteness, just for gawarr</p>
+      <div class="sticker-wall">
         <img src="assets/stickers/bow.png" alt="">
-      </div>
-    </section>
-
-    <section class="album-section">
-      <p class="eyebrow">NOW PLAYING</p>
-      <h2>A little soundtrack ♡</h2>
-
-      <div class="music-card">
-        <img src="assets/album/cover.jpg" class="album-cover"
-             alt="Album cover">
-
-        <div class="song-info">
-          <h3>Our little melody</h3>
-          <p>a song picked just for you</p>
-        </div>
-
-        <audio id="music" src="assets/music/song.mp3" preload="metadata"></audio>
-
-        <div class="player-controls">
-          <button id="playBtn" aria-label="Play or pause">▶</button>
-          <input id="progress" type="range" min="0" max="100" value="0">
-          <span id="time">0:00</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="gallery">
-      <p class="eyebrow">LITTLE THINGS</p>
-      <h2>A tiny sticker collection</h2>
-      <div class="sticker-grid">
-        <img src="assets/stickers/cat.png" alt="">
+        <img src="assets/stickers/heart.png" alt="">
         <img src="assets/stickers/flower.png" alt="">
         <img src="assets/stickers/star.png" alt="">
+        <img src="assets/stickers/butterfly.png" alt="">
+        <img src="assets/stickers/cloud.png" alt="">
       </div>
     </section>
 
-    <section class="letter-section">
-      <p class="eyebrow">A LITTLE NOTE</p>
-      <h2>Something for you ♡</h2>
-      <button id="letterBtn">Open your letter ✉</button>
-      <div id="letter" class="letter hidden">
-        <p>Dear you,</p>
-        <p>Here's a little reminder that you make ordinary days a little more special. Never forget that. ♡</p>
-        <p>With lots of love ✧</p>
+    <section class="ending">
+      <div class="ending-card">
+        <span>୨୧</span>
+        <h2>that's all for now ♡</h2>
+        <p>sending you lots of happiness and little sparkles</p>
+        <div class="ending-hearts">♡ ♡ ♡</div>
       </div>
     </section>
-
-    <footer>
-      made with a little extra love ♡
-      <p>stay lovely, always.</p>
-    </footer>
 
   </main>
+
+  <footer>made with a little extra love from ishipieee ⋆｡°✩</footer>
 
   <script src="script.js"></script>
 </body>
